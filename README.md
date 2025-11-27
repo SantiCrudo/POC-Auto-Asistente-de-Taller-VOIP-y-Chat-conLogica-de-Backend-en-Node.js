@@ -1,0 +1,2 @@
+# POC-Auto-Asistente-de-Taller-VOIP-y-Chat-conLogica-de-Backend-en-Node.js
+Producto Mínimo Viable (MVP) que demuestra la lógica de automatización de un taller automotriz. Incluye:  IVR (Voz): Menú telefónico y captura de datos por voz con transcripción a texto (Twilio).  Chatbot: Flujo conversacional de 3 pasos con validación de email.  Backend: Lógica de Node.js/Express para almacenar leads de ambos canales.
